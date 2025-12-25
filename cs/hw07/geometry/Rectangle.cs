@@ -1,0 +1,10 @@
+public class Rectangle
+{
+
+    public double Width { get; set; } = 1.0;
+    public double Height { get; set; } = 1.0;
+
+    public double area => Width * Height;
+
+    public string RecInfo => $"Rectangle: Width = {Width:N2}, Height = {Height:N2}, Area = {area:N2}";
+}

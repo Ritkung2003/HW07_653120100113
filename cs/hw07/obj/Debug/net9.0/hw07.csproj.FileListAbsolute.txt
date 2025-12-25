@@ -1,0 +1,14 @@
+D:\OOP\hw07\cs\hw07\bin\Debug\net9.0\hw07.exe
+D:\OOP\hw07\cs\hw07\bin\Debug\net9.0\hw07.deps.json
+D:\OOP\hw07\cs\hw07\bin\Debug\net9.0\hw07.runtimeconfig.json
+D:\OOP\hw07\cs\hw07\bin\Debug\net9.0\hw07.dll
+D:\OOP\hw07\cs\hw07\bin\Debug\net9.0\hw07.pdb
+D:\OOP\hw07\cs\hw07\obj\Debug\net9.0\hw07.GeneratedMSBuildEditorConfig.editorconfig
+D:\OOP\hw07\cs\hw07\obj\Debug\net9.0\hw07.AssemblyInfoInputs.cache
+D:\OOP\hw07\cs\hw07\obj\Debug\net9.0\hw07.AssemblyInfo.cs
+D:\OOP\hw07\cs\hw07\obj\Debug\net9.0\hw07.csproj.CoreCompileInputs.cache
+D:\OOP\hw07\cs\hw07\obj\Debug\net9.0\hw07.dll
+D:\OOP\hw07\cs\hw07\obj\Debug\net9.0\refint\hw07.dll
+D:\OOP\hw07\cs\hw07\obj\Debug\net9.0\hw07.pdb
+D:\OOP\hw07\cs\hw07\obj\Debug\net9.0\hw07.genruntimeconfig.cache
+D:\OOP\hw07\cs\hw07\obj\Debug\net9.0\ref\hw07.dll
